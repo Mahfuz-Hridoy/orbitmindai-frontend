@@ -1,6 +1,5 @@
-const API_BASE_URL = window.location.origin.includes('localhost') || window.location.origin.includes('127.0.0.1')
-  ? 'https://orbitmindai-backend.vercel.app/api'
-  : '/api';
+const API_BASE_URL ='https://orbitmindai-backend.vercel.app/api'
+
 
 // Auth State Helpers
 const getToken = () => localStorage.getItem('orbitmind_token');
